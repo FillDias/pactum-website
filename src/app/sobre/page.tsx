@@ -1,6 +1,7 @@
 'use client'
-import Navbar from '@/components/Navbar'
-import Footer from '@/components/Footer'
+import PageLayout from '@/components/templates/PageLayout'
+
+
 import { motion } from 'framer-motion'
 import type { Variants } from 'framer-motion'
 
@@ -43,8 +44,8 @@ const VALUES = [
 
 export default function SobrePage() {
   return (
-    <main className="bg-[#FDFCF8] min-h-screen">
-      <Navbar />
+    <PageLayout>
+
 
       {/* Hero */}
       <section className="pt-32 pb-20 border-b border-[#E8E1D4]">
@@ -203,7 +204,7 @@ export default function SobrePage() {
         </div>
       </section>
 
-      <Footer />
-    </main>
+
+    </PageLayout>
   )
 }
