@@ -1,11 +1,11 @@
-import Navbar from '@/components/Navbar'
-import Hero from '@/components/Hero'
-import AppShowcase from '@/components/AppShowcase'
-import Features from '@/components/Features'
-import ApiSection from '@/components/ApiSection'
-import ForWho from '@/components/ForWho'
-import CtaFinal from '@/components/CtaFinal'
-import Footer from '@/components/Footer'
+import Navbar from '@/components/organisms/Navbar'
+import Hero from '@/components/organisms/Hero'
+import AppShowcase from '@/components/organisms/AppShowcase'
+import Features from '@/components/organisms/Features'
+import ApiSection from '@/components/organisms/ApiSection'
+import ForWho from '@/components/organisms/ForWho'
+import CtaFinal from '@/components/organisms/CtaFinal'
+import Footer from '@/components/organisms/Footer'
 
 export default function Home() {
   return (
